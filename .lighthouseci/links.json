@@ -1,0 +1,13 @@
+{
+  "http://localhost:3005/": "https://storage.googleapis.com/lighthouse-infrastructure.appspot.com/reports/1781990295309-87194.report.html",
+  "http://localhost:3005/about": "https://storage.googleapis.com/lighthouse-infrastructure.appspot.com/reports/1781990296772-2000.report.html",
+  "http://localhost:3005/contact": "https://storage.googleapis.com/lighthouse-infrastructure.appspot.com/reports/1781990298178-42160.report.html",
+  "http://localhost:3005/book": "https://storage.googleapis.com/lighthouse-infrastructure.appspot.com/reports/1781990299593-73269.report.html",
+  "http://localhost:3005/podcast": "https://storage.googleapis.com/lighthouse-infrastructure.appspot.com/reports/1781990301006-31374.report.html",
+  "http://localhost:3005/education": "https://storage.googleapis.com/lighthouse-infrastructure.appspot.com/reports/1781990302473-76495.report.html",
+  "http://localhost:3005/marketplace": "https://storage.googleapis.com/lighthouse-infrastructure.appspot.com/reports/1781990303929-44486.report.html",
+  "http://localhost:3005/services/ayurveda": "https://storage.googleapis.com/lighthouse-infrastructure.appspot.com/reports/1781990305494-22467.report.html",
+  "http://localhost:3005/services/tarot": "https://storage.googleapis.com/lighthouse-infrastructure.appspot.com/reports/1781990306964-49315.report.html",
+  "http://localhost:3005/services/yoga-breathwork": "https://storage.googleapis.com/lighthouse-infrastructure.appspot.com/reports/1781990308383-75175.report.html",
+  "http://localhost:3005/services/addiction-recovery": "https://storage.googleapis.com/lighthouse-infrastructure.appspot.com/reports/1781990309775-23467.report.html"
+}
